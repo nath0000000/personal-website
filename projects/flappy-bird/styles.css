@@ -1,9 +1,3 @@
-@font-face {
-  font-family: flappybird;
-  src: url("http://www.mediafont.com/storage/contents/3184/font.eot"); /* IE */
-  src: url("http://www.mediafont.com/storage/contents/3184/04B_19__.TTF"); /* non-IE */
-}
-
 body {
   background-color: black;
 }

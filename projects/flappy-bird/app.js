@@ -125,3 +125,10 @@ function game(){
 }
       
 document.addEventListener("DOMContentLoaded", game)
+
+// Stop the space bar from scrolling the page while playing
+window.addEventListener('keydown', function(e) {
+    if (e.keyCode == 32 && e.target == document.body) {
+        e.preventDefault();
+    }
+});

@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Flappy Bird</title>
     <link rel="stylesheet" href="/projects/flappy-bird/styles.css" />
     <script src="/projects/flappy-bird/app.js" charset="utf-8"></script>
@@ -31,12 +34,5 @@
     </div>
 
 </body>
-<script>
-    window.addEventListener('keydown', function(e) {
-        if(e.keyCode == 32 && e.target == document.body) {
-          e.preventDefault();
-        }
-      });      
-</script>
 
 </html>
